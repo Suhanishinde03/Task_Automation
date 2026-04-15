@@ -1,0 +1,7 @@
+Extracted Emails — 2026-04-15 19:55:50.837376
+Source file : C:\Users\Suhani\OneDrive\Desktop\Task_Automation\Contacts.txt
+Total found : 3  |  Unique: 2
+────────────────────────────────────────────
+
+info@yahoo.com
+test@gmail.com

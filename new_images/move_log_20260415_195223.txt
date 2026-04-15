@@ -1,0 +1,7 @@
+Move Log — 2026-04-15 19:52:45.411151
+Source      : C:\Users\Suhani\OneDrive\Desktop\Task_Automation\Images
+Destination : C:\Users\Suhani\OneDrive\Desktop\Task_Automation\new_images
+
+  134070978843520576.jpg
+
+Total files moved: 1
